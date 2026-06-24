@@ -10,11 +10,11 @@
   },
   "dependencies": {
     "autoprefixer": "10.4.19",
-    "axios": "^1.7.2",
-    "eslint": "8.57.0",
-    "eslint-config-next": "14.2.4",
-    "next": "14.2.4",
-    "postcss": "8.4.39",
+    "axios": "^1.16.0",
+    "eslint": "10.5.0",
+    "eslint-config-next": "16.2.9",
+    "next": "15.5.18",
+    "postcss": "8.5.10",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "tailwindcss": "3.4.4"
